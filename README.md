@@ -24,30 +24,6 @@ This project demonstrates CRUD operations (Create, Read, Update, Delete) with a 
 - **Bootstrap 5** (styling)
 - **MockAPI** (fake backend for employee data)
 
----
-
-## Project Structure
-ems-app/
-│
-├── public/              # index.html
-├── src/
-│   ├── components/      # Vue components
-│   │   ├── HeaderBar.vue
-│   │   ├── EmployeeForm.vue
-│   │   ├── EmployeeTable.vue
-│   │   ├── StatsCard.vue
-│   │   └── SearchBar.vue (optional)
-│   ├── services/
-│   │   └── api.js       # Axios API layer
-│   ├── App.vue          # Main component
-│   ├── main.js          # Entry point
-│   └── style.css        # Custom styles
-├── package.json
-└── README.md
-
-Code
-
----
 
 ## Setup Instructions
 
@@ -68,8 +44,8 @@ Open in browser:
 Code
 http://localhost:8080
 
-# User Interface
-![ui image](".\screenshots\ui interface.png")
-# Demonstration
-![demo1](".\screenshots\demo 1.png")
-![demo2](".\screenshots\demo 2.png")
+## User Interface
+![ui image](.\screenshots\ui interface.png)
+## Demonstration
+![demo1](.\screenshots\demo 1.png)
+![demo2](.\screenshots\demo 2.png)
