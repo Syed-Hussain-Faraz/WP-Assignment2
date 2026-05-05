@@ -45,7 +45,8 @@ Code
 http://localhost:8080
 
 ## User Interface
-![ui image](.\screenshots\ui interface.png)
+![UI](./screenshots/ui-interface.png)
+
 ## Demonstration
-![demo1](.\screenshots\demo 1.png)
-![demo2](.\screenshots\demo 2.png)
+![Demo1](./screenshots/demo-1.png)
+![Demo2](./screenshots/demo-2.png)
